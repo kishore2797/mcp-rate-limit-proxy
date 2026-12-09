@@ -1,0 +1,16 @@
+{
+  "name": "mcp-rate-limit-proxy",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node 24 HTTP JSON-RPC proxy for MCP endpoints with per-tenant & per-tool token-bucket rate limiting, concurrency semaphore, circuit breaker, schema validation, and Prometheus metrics.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["mcp", "rate-limiter", "token-bucket", "circuit-breaker", "prometheus", "proxy", "nodejs"],
+  "author": "Kishore K <kishorek1127@gmail.com>",
+  "license": "MIT"
+}
